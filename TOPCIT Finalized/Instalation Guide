@@ -1,0 +1,8 @@
+Para sa Frontend which is yung current directory
+1. Open terminal
+2. paste "npm i" para ma-install mga dependencies
+
+q
+Para sa backend, open terminal tapos navigate mo yung directory ng backend /backend
+1. Open terminal dun sa backend (Hindi same directory dito sa frontend ah lutang ka pag ganun)
+2. Once nandun kana paste "npm i" para ma-install mo mga ibang bad bitches 

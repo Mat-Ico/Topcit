@@ -1,0 +1,566 @@
+﻿.learning-path-main {
+    min-height: calc(100vh - 70px);
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    padding-top: 40px;
+}
+
+.learning-path-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 40px;
+}
+
+.learning-path-header {
+    margin-bottom: 48px;
+}
+
+.learning-path-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    margin-bottom: 24px;
+    padding: 0;
+}
+
+.learning-path-back-btn:hover {
+    color: #2563eb;
+}
+
+.learning-path-title h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.learning-path-title p {
+    font-size: 18px;
+    color: #64748b;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.learning-path-overview {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 48px;
+}
+
+.learning-path-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+.learning-path-stat-item {
+    text-align: center;
+    padding: 24px;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.learning-path-stat-number {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.learning-path-stat-label {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.learning-path-overview-description {
+    font-size: 16px;
+    color: #475569;
+    line-height: 1.7;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.learning-path-timeline-section {
+    margin-bottom: 48px;
+}
+
+.learning-path-timeline-section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.learning-path-timeline-container {
+    position: relative;
+    padding: 0 20px;
+}
+
+.learning-path-timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, #2563eb, #3b82f6);
+    transform: translateX(-50%);
+}
+
+.learning-path-timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.learning-path-timeline-item.even {
+    flex-direction: row-reverse;
+}
+
+.learning-path-timeline-content {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: calc(50% - 30px);
+    position: relative;
+}
+
+.learning-path-timeline-item.even .learning-path-timeline-content::before {
+    content: '';
+    position: absolute;
+    right: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 10px solid transparent;
+    border-left-color: white;
+}
+
+.learning-path-timeline-item.odd .learning-path-timeline-content::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 10px solid transparent;
+    border-right-color: white;
+}
+
+.learning-path-timeline-node {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    background: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    z-index: 2;
+}
+
+.learning-path-course-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.learning-path-course-description {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.learning-path-course-meta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.learning-path-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.learning-path-skills-section {
+    margin-bottom: 48px;
+}
+
+.learning-path-skills-section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.learning-path-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.learning-path-skill-category {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.learning-path-skill-category h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.learning-path-skill-icon {
+    width: 32px;
+    height: 32px;
+    background: #2563eb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.learning-path-skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.learning-path-skill-list li {
+    padding: 8px 0;
+    font-size: 14px;
+    color: #475569;
+    border-bottom: 1px solid #f1f5f9;
+    position: relative;
+    padding-left: 20px;
+}
+
+.learning-path-skill-list li::before {
+    content: 'âœ“';
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-weight: 600;
+}
+
+.learning-path-skill-list li:last-child {
+    border-bottom: none;
+}
+
+.learning-path-career-section {
+    margin-bottom: 48px;
+}
+
+.learning-path-career-section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.learning-path-career-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.learning-path-career-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.learning-path-career-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.learning-path-career-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    color: white;
+}
+
+.learning-path-career-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.learning-path-career-description {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.learning-path-salary-range {
+    font-size: 16px;
+    font-weight: 600;
+    color: #059669;
+    margin-bottom: 16px;
+}
+
+.learning-path-career-requirements {
+    font-size: 12px;
+    color: #64748b;
+    text-align: left;
+}
+
+.learning-path-prerequisites-section {
+    margin-bottom: 48px;
+}
+
+.learning-path-prerequisites-section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.learning-path-prerequisites-content {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.learning-path-prerequisites-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+.learning-path-prerequisite-category h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.learning-path-prerequisite-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.learning-path-prerequisite-category li {
+    padding: 8px 0;
+    font-size: 14px;
+    color: #475569;
+    border-bottom: 1px solid #f1f5f9;
+    position: relative;
+    padding-left: 20px;
+}
+
+.learning-path-prerequisite-category li::before {
+    content: 'â€¢';
+    position: absolute;
+    left: 0;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.learning-path-prerequisite-category li:last-child {
+    border-bottom: none;
+}
+
+.learning-path-action-section {
+    margin-bottom: 48px;
+}
+
+.learning-path-action-card {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    border-radius: 16px;
+    padding: 48px;
+    text-align: center;
+    color: white;
+}
+
+.learning-path-action-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.learning-path-action-card p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 32px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.learning-path-action-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.learning-path-btn-primary {
+    padding: 16px 32px;
+    background: white;
+    color: #2563eb;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.learning-path-btn-primary:hover {
+    background: #f8fafc;
+    transform: translateY(-2px);
+}
+
+.learning-path-btn-secondary {
+    padding: 16px 32px;
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.learning-path-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: white;
+}
+
+@media (max-width: 768px) {
+    .learning-path-container {
+        padding: 20px 16px;
+    }
+    
+    .learning-path-title h1 {
+        font-size: 36px;
+    }
+    
+    .learning-path-timeline-line {
+        left: 20px;
+    }
+    
+    .learning-path-timeline-item {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 60px;
+    }
+    
+    .learning-path-timeline-item.even {
+        flex-direction: column;
+    }
+    
+    .learning-path-timeline-content {
+        width: 100%;
+    }
+    
+    .learning-path-timeline-content::before {
+        display: none;
+    }
+    
+    .learning-path-timeline-node {
+        left: 20px;
+    }
+    
+    .learning-path-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .learning-path-action-card {
+        padding: 32px 20px;
+    }
+    
+    .learning-path-action-card h3 {
+        font-size: 24px;
+    }
+    
+    .learning-path-action-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .learning-path-btn-primary,
+    .learning-path-btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .learning-path-title h1 {
+        font-size: 28px;
+    }
+    
+    .learning-path-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .learning-path-skills-grid,
+    .learning-path-career-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .learning-path-prerequisites-grid {
+        grid-template-columns: 1fr;
+    }
+}
